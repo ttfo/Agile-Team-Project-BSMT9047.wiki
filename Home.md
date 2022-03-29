@@ -12,4 +12,9 @@ Group 3
 
 The scope and requirements of this work are defined by the assignment details that are available in [here](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/AssignmentDetails.pdf).
 
+***
+## Docs & resources
+
+* [GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+
 
