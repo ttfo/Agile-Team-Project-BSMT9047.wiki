@@ -2,19 +2,19 @@
 
 ***
 
-## Sub-section 1
+## Project Management, short history
 
 [200 words]
 
 ***
 
-## Sub-section 2
+## Why is Project Management important?
 
 [200 words]
 
 ***
 
-## Sub-section 3
+## Linear approach to Project Management (Waterfall Methodology)
 
 [200 words]
 
