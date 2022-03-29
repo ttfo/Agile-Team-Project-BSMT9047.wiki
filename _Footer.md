@@ -1,1 +1,1 @@
-Agile Project Management BSMT9047 - GROUP 3 - students: [TO FILL] & [TO FILL] & Mattia Bergamini (D21128811)
+Agile Project Management BSMT9047 - GROUP 3 - students: Abderrezak Aliane (Zak) (D00000) & Mattia Bergamini (D21128811) & [TO FILL] 
