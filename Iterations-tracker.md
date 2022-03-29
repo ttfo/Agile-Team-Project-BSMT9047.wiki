@@ -1,4 +1,4 @@
-[TO FILL]
+This table is used to track action items in the group.
 
 | Action | Iteration | Date or Date range | Owner | Participants or stakeholders | Status
 | --- | --- | --- | --- | --- | --- |
