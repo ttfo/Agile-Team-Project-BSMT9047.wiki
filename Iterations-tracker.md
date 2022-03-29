@@ -7,7 +7,7 @@ This table is used to track action items in the group.
 | Create git-hub wiki | 1 | 29/03 | Mattia | Group 3 | Completed: wiki is created
 | Create customer side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Open
 | Action item | 1 | xx/03 | xx | xx | Open/In Progress/ Completed: xx
-| Action item | 1 | xx/03 | xx | xx | Open/In Progress/ Completed: xx
+| Weekly sprint review | 1 | 04/04 | Zak & Mattia | Group 3 | Open
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
