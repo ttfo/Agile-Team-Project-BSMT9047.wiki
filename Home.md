@@ -8,8 +8,8 @@ Lecturer:
 Group 3
 
 ***
-## Scope
+## Scope & requirements
 
-The scope is defined by the assignment details that are available in [here](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/AssignmentDetails.pdf).
+The scope and requirements of this work are defined by the assignment details that are available in [here](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/AssignmentDetails.pdf).
 
 
