@@ -1,28 +1,28 @@
 [TO FILL]
 
 ***
-## Linear approach to Cost Management (Waterfall Methodology), overview
+## 1. Linear approach to Cost Management (Waterfall Methodology), overview
 
 200 WORDS
 
 e.g. Work-breakdown structure (WBS)
 
 ***
-## Cost Management planning
+## 2. Cost Management planning
 
 [200 words]
 
 ***
-## Estimating costs
+## 3. Estimating costs
 
 [200 words]
 
 ***
-## Determining budget
+## 4. Determining budget
 
 [200 words]
 
 ***
-## Controlling costs
+## 5. Controlling costs
 
 [200 words]
