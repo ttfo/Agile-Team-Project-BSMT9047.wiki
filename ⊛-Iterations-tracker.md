@@ -6,7 +6,7 @@ This table is used to track action items in the group.
 | Kick-off meeting | 1 | 29/03 | Zak | Zak & Mattia | Completed: discussed items on agenda and next steps; [link to action plan](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/GROUP%203%20ACTION%20PLAN%201.docx)
 | Create git-hub wiki | 1 | 29/03 | Mattia | Group 3 | Completed: wiki is created
 | Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required)
-| Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed 
+| Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed - Splitted out the sections for the first sprint.
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia | Group 3 | Open
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
