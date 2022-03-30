@@ -5,7 +5,7 @@ This is a collaborative and iterative work for the Agile Project Management cour
 Lecturer: 
 [Saad Ahmed](https://www.linkedin.com/in/saadahmed87)
 
-Group 3
+**Group 3 (Cost management)**
 
 ***
 ## Scope & requirements
