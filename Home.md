@@ -6,6 +6,7 @@ Lecturer:
 [Saad Ahmed](https://www.linkedin.com/in/saadahmed87)
 
 **Group 3**
+
 Assigned knowledge area: **Cost Management**
 
 ***
