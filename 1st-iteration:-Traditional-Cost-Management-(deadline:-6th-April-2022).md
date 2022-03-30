@@ -3,7 +3,8 @@
 ***
 ## Linear approach to Cost Management (Waterfall Methodology), overview
 
-[200 words]
+Todays is sunny
+
 e.g. Work-breakdown structure (WBS)
 
 ***
