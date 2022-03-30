@@ -1,6 +1,6 @@
 ![Group 3 logo](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/agile-flaticon-256.png?raw=true)
 
-Welcome to the Agile-Team-Project-BSMT9047 wiki!
+Welcome to the Group 3 Team Project wiki!
 
 This is a collaborative and iterative work for the Agile Project Management course at [Technological University Dublin](https://www.tudublin.ie/). We are tracking our iterations on [this page](https://github.com/ttfo/Agile-Team-Project-BSMT9047/wiki/%E2%8A%9B-Iterations-tracker).
 
