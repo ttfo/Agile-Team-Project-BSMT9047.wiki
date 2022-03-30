@@ -2,7 +2,9 @@
 ![Group 3 Agile Project Team - Cost Management](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/agile-team-name-color.png?raw=true)
 
 
+
 **_Welcome to the Group 3 Team Project wiki!_**
+
 
 This is a collaborative and iterative work for the Agile Project Management course at [Technological University Dublin](https://www.tudublin.ie/). We are tracking our iterations on [this page](https://github.com/ttfo/Agile-Team-Project-BSMT9047/wiki/%E2%8A%9B-Iterations-tracker).
 
