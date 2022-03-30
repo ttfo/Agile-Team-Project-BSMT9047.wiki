@@ -9,7 +9,7 @@ Lecturer:
 [Saad Ahmed](https://www.linkedin.com/in/saadahmed87)
 
 **Group 3**
-- Students: 
+Students: 
 * Zak Aliane (D21128987)
 * Mattia Bergamini (D21128811)
 
