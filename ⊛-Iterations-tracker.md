@@ -10,7 +10,7 @@ This table is used to track action items in the group.
 | Weekly sprint review | 1 | 04/04 | Zak & Mattia | Group 3 | Open
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| Action item | 2 | 11/04 | Zak & Mattia | Group 3 | Open
 | Action item | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | Action item | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| Action item | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| Action item | 3 | 25/04 | Zak & Mattia | Group 3 | Open
