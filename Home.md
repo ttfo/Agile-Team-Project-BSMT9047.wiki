@@ -12,6 +12,8 @@ Lecturer:
 Students: 
 * Zak Aliane (D21128987)
 * Mattia Bergamini (D21128811)
+* Juarez Barbosa - Absent - Not responded to multiple e-mails.
+* Caroline Doyle - Absent - Could not be traced.
 
 Assigned knowledge area: **Cost Management**
 
