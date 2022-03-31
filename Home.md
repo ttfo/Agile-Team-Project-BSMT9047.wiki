@@ -25,6 +25,7 @@ The scope and requirements of this work are defined by the assignment details th
 ***
 ## Docs & resources
 
+* [Agile manifesto](https://agilemanifesto.org/)
 * [GitHub wikis help page](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
 ***
