@@ -7,7 +7,7 @@ This table is used to track action items in the group.
 | Create git-hub wiki with 1 page per iteration + home, iteration tracker & bibliography | 1 | 29/03 - 30/03 | Mattia | Group 3 | Completed: wiki is created
 | Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required)
 | Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed - Split out the sections for the first sprint
-| Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | In Progress
+| Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | Completed on 31/03
 | Complete sections 2, 4 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | In Progress
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia | Group 3 | Open
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
