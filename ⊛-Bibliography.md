@@ -6,7 +6,7 @@ McQuinn, C. (2022, February 23). Claims for additional costs from builders of ne
 
 Mulcahy, R. (2018). PMP Exam Prep. Princeton (9th ed.). United States of America: RMC Publications, Inc.
 
-Reichel, C. W. (2006). Earned value management systems (EVMS): "you too can do earned value management" Paper presented at PMI® Global Congress 2006—North America, Seattle, WA. Newtown Square, PA: Project Management Institute.
+Reichel, C. W. (2006). Earned value management systems (EVMS): "you too can do earned value management" Paper presented at PMI® Global Congress 2006—North America, Seattle, WA. Newtown Square, PA: Project Management Institute. Retrieved March 31, 2022 from [www.pmi.org]( https://www.pmi.org/learning/library/earned-value-management-systems-analysis-8026).
 
 Scott, W. C. (2016, February 8). Earned Value Analysis. National Institute of Building Sciences. Retrieved March 31, 2022 from [www.wbdg.org]( https://www.wbdg.org/resources/earned-value-analysis).
 
