@@ -10,9 +10,9 @@ This table is used to track action items in the group.
 | Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | In Progress
 | Complete sections 2, 4 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | In Progress
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia | Group 3 | Open
-| Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| Action item | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | ⊛ Weekly sprint review | 2 | 11/04 | Zak & Mattia | Group 3 | Open
-| Action item | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| Action item | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
+| [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | ⊛ Weekly sprint review/ Closure of the project | 3 | 25/04 | Zak & Mattia | Group 3 | Open
