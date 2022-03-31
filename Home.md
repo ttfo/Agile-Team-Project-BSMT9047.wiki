@@ -3,7 +3,7 @@
 
 **_Welcome to "Group 3" Project on Wiki!_**
 
-This is a collaborative and iterative work for the Agile Project Management course at [Technological University Dublin](https://www.tudublin.ie/). We are tracking our iterations on [this page](https://github.com/ttfo/Agile-Team-Project-BSMT9047/wiki/%E2%8A%9B-Iterations-tracker).
+This is a collaborative and iterative work for the Agile Project Management course at [Technological University Dublin](https://www.tudublin.ie/). We are tracking our iterations on [this page](https://github.com/ttfo/Agile-Team-Project-BSMT9047/wiki/%E2%8A%9B-Iterations-tracker). A [history of all changes](https://github.com/ttfo/Agile-Team-Project-BSMT9047/wiki/_history) to this wiki is also available.
 
 Lecturer: 
 [Saad Ahmed](https://www.linkedin.com/in/saadahmed87)
