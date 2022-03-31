@@ -25,7 +25,7 @@ The scope and requirements of this work are defined by the assignment details th
 ***
 ## Docs & resources
 
-* [GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+* [GitHub wikis help page](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
 ***
 ### Attributions
