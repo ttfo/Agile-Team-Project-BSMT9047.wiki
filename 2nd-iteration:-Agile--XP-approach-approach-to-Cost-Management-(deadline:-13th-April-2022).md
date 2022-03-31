@@ -5,8 +5,6 @@
 
 [200 words]
 
-[Agile manifesto](https://agilemanifesto.org/)
-
 ***
 ## 2. Cost Management through sprints or iterations (planning, backlog, reviews, retrospectives)
 
