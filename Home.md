@@ -12,7 +12,7 @@ Lecturer:
 Students: 
 * Zak Aliane (D21128987) - GitHub user [Zak-TU](https://github.com/Zak-TU).
 * Mattia Bergamini (D21128811) - GitHub user [ttfo](https://github.com/ttfo).
-* Juarez - TBC
+* Mark Ryan -  GitHub user [mark-606](https://github.com/mark-606).
 
 
 Assigned knowledge area: **Cost Management**
