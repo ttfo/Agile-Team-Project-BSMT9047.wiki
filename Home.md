@@ -13,7 +13,7 @@ Students:
 * Zak Aliane (D21128987) - GitHub user [Zak-TU](https://github.com/Zak-TU).
 * Mattia Bergamini (D21128811) - GitHub user [ttfo](https://github.com/ttfo).
 * Juarez - TBC
-* Caroline - TBC
+
 
 Assigned knowledge area: **Cost Management**
 
