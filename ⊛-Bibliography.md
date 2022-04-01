@@ -10,4 +10,19 @@ Reichel, C. W. (2006). Earned value management systems (EVMS): "you too can do e
 
 Scott, W. C. (2016, February 8). Earned Value Analysis. National Institute of Building Sciences. Retrieved March 31, 2022 from [www.wbdg.org]( https://www.wbdg.org/resources/earned-value-analysis).
 
-Smith, P. (2013). Project Cost Management – global issues and challenges. Dubrovnik, Croatia: 27th IPMA (International Project Management Association) World Congress. Retrieved March 31, 2022 from [www.sciencedirect.com](https://www.sciencedirect.com/journal/procedia-social-and-behavioral-sciences/vol/119/suppl/C). 
+Smith, P. (2013). Project Cost Management – global issues and challenges. Dubrovnik, Croatia: 27th IPMA (International Project Management Association) World Congress. Retrieved March 31, 2022 from [www.sciencedirect.com](https://www.sciencedirect.com/journal/procedia-social-and-behavioral-sciences/vol/119/suppl/C).
+
+Contract Award—Catering And Catering Services Framework Agreement, Romania (471173863). (n.d.). Retrieved 31 March 2022, from https://www.tendersinfo.com/tenders_details/471173863?desc=Catering-And-Catering-Services-Framework-Agreement
+
+How to Make a Cost Management Plan. (2022, February 15). ProjectManager.Com. https://www.projectmanager.com/blog/cost-management-plan
+Leinwand, P., & Couto, V. (2017, March 10).
+
+How to Cut Costs More Strategically. Harvard Business Review. https://hbr.org/2017/03/how-to-cut-costs-more-strategically
+
+Mulcahy, R. (2018). PMP Exam Prep. Princeton (9th ed.). United States of America: RMC Publications, Inc.
+
+Project—Eco-net—Spanish Network Of Alternative Fuels Refuelling Stations, Spain (471678015). (n.d.). Retrieved 31 March 2022, from https://www.tendersinfo.com/tenders_details/471678015
+
+Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrieved 31 March 2022, from https://www.tendersinfo.com/details/471683051?desc=Secondary-School-Construction-Work
+
+What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
