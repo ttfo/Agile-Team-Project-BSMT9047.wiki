@@ -1,1 +1,1 @@
-Agile Project Management BSMT9047 - GROUP 3 - students: Zak Aliane (D21128987) & Mattia Bergamini (D21128811) & [TO FILL] 
+Agile Project Management BSMT9047 - GROUP 3 - students: Zak Aliane (D21128987) & Mattia Bergamini (D21128811) & [Mark Ryan] 
