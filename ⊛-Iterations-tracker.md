@@ -8,7 +8,9 @@ This table is used to track action items in the group.
 | Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required)
 | Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed - Split out the sections for the first sprint
 | Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | Completed on 31/03
-| Complete sections 2, 4 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | Section 2 Completed 01/04, Section 4 in Progress
+| Complete section 2 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | Section 2 Completed 01/04, Section 4 in Progress
+| Mark onboarding (access to GitHub, share docs, etc.) | 1 | 01/04 | Zak & Mattia | Group 3 | In Progress
+| Complete section 4 of '1st iteration: Traditional Cost Management' | 1 | 01/04 - 04/04 | Mark | Group 3 | In Progress
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia | Group 3 | Open
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
