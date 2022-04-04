@@ -1,4 +1,5 @@
 [TO FILL]
+Lean, Extreme Programming (XP) and Scrum
 
 ***
 ## 1. Roles and responsibilities for Cost Management in Agile
@@ -16,13 +17,11 @@ Extreme Programming
 Scrum
 
 ***
-## 3. Cost Management in Lean
-
+## 3. Estimating costs in Agile methodologies
 [200 words]
-Planning, estimating costs, determining budgets
 
 ***
-## 4. Cost Management in Extreme Programming (XP) and Scrum
+## 4. Determining budget in Agile methodologies
 
 [200 words]
 Planning, estimating costs, determining budgets
