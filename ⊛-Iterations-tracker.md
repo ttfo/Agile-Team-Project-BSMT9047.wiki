@@ -5,7 +5,7 @@ This table is used to track action items in the group.
 | Contact members of team and compile agenda for 1st meeting | 1 | 25/03 - 29/03 | Zak | Group 3 | Completed
 | Kick-off meeting | 1 | 29/03 | Zak | Zak & Mattia | Completed: discussed items on agenda and next steps; defined roles & responsibilities [link to action plan](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/GROUP%203%20ACTION%20PLAN%201.docx)
 | Create git-hub wiki with 1 page per iteration + home, iteration tracker & bibliography | 1 | 29/03 - 30/03 | Mattia | Group 3 | Completed: wiki is created
-| Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required)
+| Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required, items have been sorted alphabetically)
 | Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed - Split out the sections for the first sprint
 | Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | Completed on 31/03
 | Complete section 2 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | Section 2 Completed 01/04
