@@ -12,9 +12,9 @@ This table is used to track action items in the group.
 | Mark onboarding (access to GitHub, share docs, etc.) | 1 | 01/04 | Zak & Mattia | Mark & Zak & Mattia | Completed
 | Complete section 4 of '1st iteration: Traditional Cost Management' | 1 | 01/04 - 04/04 | Mark | Group 3 | Completed
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia & Mark | Group 3 | Completed
-| Complete sections 1, 2 of '2nd iteration' | 2 | 04/04 - 11/04 | Zak | Group 3 | In Progress
-| Complete sections 3, 4 of '2nd iteration' | 2 | 04/04 - 11/04 | Mark | Group 3 | In Progress
-| Complete sections 5 of '2nd iteration' | 2 | 04/04 - 11/04 | Mattia | Group 3 | In Progress
+| Complete sections 1, 2 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Zak | Group 3 | In Progress
+| Complete sections 3, 4 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mark | Group 3 | In Progress
+| Complete sections 5 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mattia | Group 3 | In Progress
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | ⊛ Weekly sprint review | 2 | 11/04 | Zak & Mattia & Mark | Group 3 | Open
 | [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
