@@ -2,7 +2,7 @@
 Lean, Extreme Programming (XP) and Scrum
 
 ***
-## 1. Roles and responsibilities for Cost Management in Agile
+## 1. Roles and responsibilities for Cost Management in Agile, overview
 
 [200 words]
 
