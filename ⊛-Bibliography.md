@@ -1,5 +1,13 @@
 _The bibliography follows the [TU Dublin Style Guide](https://github.com/ttfo/Agile-Team-Project-BSMT9047/blob/main/TU_Dublin_Style_Guide_College_of_Business_2020.pdf)._
 
+### A
+
+American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022 from [asq.org](https://asq.org/quality-resources/lean).
+
+### C
+
+Cottmeyer, M. (2008). Refactor your PMP: Cost Management. Retrieved April 9, 2022 from [www.leadingagile.com](https://www.leadingagile.com/2008/06/refactor-your-pmp-cost-management/). 
+
 Lukas, J. A. (2008). Earned Value Analysis – why it doesn't work. AACE (American Association of Cost Engineering) International Transactions. Retrieved March 31, 2022 from [leanconstruction.org](https://leanconstruction.org/uploads/wp/media/docs/chapterpdf/israel/LukasPaper_Earned-Value-Analysis_EVM.pdf). 
 
 McQuinn, C. (2022, February 23). Claims for additional costs from builders of new children’s hospital now total €554m. The Irish Times. Retrieved March 31, 2022 from [www.irishtimes.com](https://www.irishtimes.com/news/health/claims-for-additional-costs-from-builders-of-new-children-s-hospital-now-total-554m-1.4810352).
@@ -27,9 +35,9 @@ Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrie
 
 What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
 
-American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022 from [asq.org](https://asq.org/quality-resources/lean).
 
-Cottmeyer, M. (2008). Refactor your PMP: Cost Management. Retrieved April 9, 2022 from [www.leadingagile.com](https://www.leadingagile.com/2008/06/refactor-your-pmp-cost-management/). 
+
+
 
 Elatta, S. and Morrell, K. (2010). Why failing early in agile is a good thing! A case study from Mutual of Omaha. PMI Global Congress—North America. Retrieved April 9, 2022 from [www.pmi.org](https://www.pmi.org/learning/library/project-failing-early-agile-framework-6556). 
 
