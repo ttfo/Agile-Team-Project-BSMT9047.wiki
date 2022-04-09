@@ -26,3 +26,11 @@ Project—Eco-net—Spanish Network Of Alternative Fuels Refuelling Stations, Sp
 Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrieved 31 March 2022, from https://www.tendersinfo.com/details/471683051?desc=Secondary-School-Construction-Work
 
 What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
+
+American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022 from [asq.org](https://asq.org/quality-resources/lean).
+
+Cottmeyer, M. (2008). Refactor your PMP: Cost Management. Retrieved April 9, 2022 from [www.leadingagile.com](https://www.leadingagile.com/2008/06/refactor-your-pmp-cost-management/). 
+
+Elatta, S. and Morrell, K. (2010). Why failing early in agile is a good thing! A case study from Mutual of Omaha. PMI Global Congress—North America. Retrieved April 9, 2022 from [www.pmi.org](https://www.pmi.org/learning/library/project-failing-early-agile-framework-6556). 
+
+Flyvbjerg, B. and Budzier, A. (2011). Why Your IT Project May Be Riskier Than You Think. Harvard Business Review. Retrieved April 9, 2022 from [hbr.org](https://hbr.org/2011/09/why-your-it-project-may-be-riskier-than-you-think).
