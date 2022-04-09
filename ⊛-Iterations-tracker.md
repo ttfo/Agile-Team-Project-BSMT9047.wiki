@@ -8,13 +8,13 @@ This table is used to track action items in the group.
 | Create custom side-bar | 1 | 29/03 - 04/04 | Mattia | Group 3 | Removed from backlog (no longer required, items have been sorted alphabetically)
 | Catch Up Meeting | 1 | 30/03 | Zak | Mattia & Zak | Completed - Split out the sections for the first sprint
 | Complete sections 1, 3, 5 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Mattia | Group 3 | Completed on 31/03
-| Complete section 2 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | Section 2 Completed 01/04
+| Complete section 2 of '1st iteration: Traditional Cost Management' | 1 | 30/03 - 04/04 | Zak | Group 3 | Completed 01/04
 | Mark onboarding (access to GitHub, share docs, etc.) | 1 | 01/04 | Zak & Mattia | Mark & Zak & Mattia | Completed
 | Complete section 4 of '1st iteration: Traditional Cost Management' | 1 | 01/04 - 04/04 | Mark | Group 3 | Completed
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia & Mark | Group 3 | Completed
 | Complete sections 1, 2 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Zak | Group 3 | In Progress
 | Complete sections 3, 4 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mark | Group 3 | In Progress
-| Complete sections 5 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mattia | Group 3 | Completed
+| Complete sections 5 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mattia | Group 3 | Completed 09/04
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | ⊛ Weekly sprint review | 2 | 11/04, 2pm | Zak & Mattia & Mark | Group 3 | Open
 | [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
