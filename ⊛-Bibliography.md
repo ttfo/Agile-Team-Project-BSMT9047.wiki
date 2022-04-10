@@ -52,6 +52,18 @@ Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrie
 
 What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
 
+***
+
+Accounting for agile projects. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/accounting-agile-projects-9303
+Cost Management. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/cost-management-body-knowledge-project-1816
+Influence diagram understand interrelationship information flows. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/influence-diagram-understand-interrelationship-information-flows-2105
+New product development. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/new-products-development-tools-tips-techniques-7684
+Project management Glossary | Terms used by project professional. (2020, April 22). https://www.apm.org.uk/resources/glossary/
+Right Mix?Creating Transparency with Kanban and Daily Standups. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/creating-transparency-kanban-daily-standups-11513
+The Science of Uncertainty? Project Estimation | PMI. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/science-uncertainty-project-estimation-11520
+Traffic lights to burndowns. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/introduction-visual-management-systems-5960
+Transitioning to agile. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/transitioning-agile-ten-success-strategies-5841
+Understanding risk exposure using multiple hierarchies. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/understanding-risk-exposure-multiple-hierarchies-7367
 
 
 
