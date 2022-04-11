@@ -12,7 +12,7 @@ This table is used to track action items in the group.
 | Mark onboarding (access to GitHub, share docs, etc.) | 1 | 01/04 | Zak & Mattia | Mark & Zak & Mattia | Completed
 | Complete section 4 of '1st iteration: Traditional Cost Management' | 1 | 01/04 - 04/04 | Mark | Group 3 | Completed
 | ⊛ Weekly sprint review | 1 | 04/04, 2pm | Zak & Mattia & Mark | Group 3 | Completed
-| Complete sections 1, 2 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Zak | Group 3 | In Progress
+| Complete sections 1, 2 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Zak | Group 3 | Completed 11/04
 | Complete sections 3, 4 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mark | Group 3 | In Progress
 | Complete sections 5 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mattia | Group 3 | Completed 09/04
 | ⊛ Weekly sprint review | 2 | 11/04, 4pm | Zak & Mattia & Mark | Group 3 | Completed
@@ -20,4 +20,5 @@ This table is used to track action items in the group.
 | Complete sections 2 of '3rd iteration: Traditional Cost Management vs. Agile XP Approach (deadline: 27th April 2022)' | 3 | 12/04 - 25/04 | Mattia | Group 3 | In Progress
 | Complete sections 3 of '3rd iteration: Traditional Cost Management vs. Agile XP Approach (deadline: 27th April 2022)' | 3 | 12/04 - 25/04 | Mark | Group 3 | In Progress
 | ⊛ Weekly sprint review | 3 | 21/04, 2pm | Zak & Mattia & Mark | Group 3 | Open
+| Review references to make them consistent | 3 | 25/04 - 27/04 | Mattia | Group 3 | Open
 | ⊛ Closure of the project | 3 | 25/04 | Zak & Mattia & Mark | Group 3 | Open
