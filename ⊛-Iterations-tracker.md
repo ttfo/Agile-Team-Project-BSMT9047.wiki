@@ -16,7 +16,8 @@ This table is used to track action items in the group.
 | Complete sections 3, 4 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mark | Group 3 | In Progress
 | Complete sections 5 of '2nd iteration: Agile XP approach approach to Cost Management' | 2 | 04/04 - 11/04 | Mattia | Group 3 | Completed 09/04
 | [Action item - PLACEHOLDER] | 2 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| ⊛ Weekly sprint review | 2 | 11/04, 2pm | Zak & Mattia & Mark | Group 3 | Open
+| ⊛ Weekly sprint review | 2 | 11/04, 4pm | Zak & Mattia & Mark | Group 3 | Completed
+| ⊛ Weekly sprint review | 3 | 21/04, 2pm | Zak & Mattia & Mark | Group 3 | Open
 | [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
 | [Action item - PLACEHOLDER] | 3 | xx/04 | xx | xx | Open/In Progress/ Completed: xx
-| ⊛ Weekly sprint review/ Closure of the project | 3 | 25/04 | Zak & Mattia & Mark | Group 3 | Open
+| ⊛ Closure of the project | 3 | 25/04 | Zak & Mattia & Mark | Group 3 | Open
