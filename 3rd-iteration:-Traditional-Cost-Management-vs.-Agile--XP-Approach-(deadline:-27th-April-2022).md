@@ -18,7 +18,7 @@ HOW DO WATERFALL AND AGILE PROJECT ESTIMATES DIFFER? - [link](https://www.swarmo
 [200 words]
 
 ***
-## 3. Controlling cost and avoiding budget overruns
+## 3. Differences and similarities in controlling cost and avoiding budget overruns
 
 (“Agile teams are most concerned with how quickly the project begins delivering value and at what rate”; act on shorter release cycles to avoid budget overruns)
 [200 words]
