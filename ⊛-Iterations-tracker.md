@@ -1,4 +1,5 @@
 This table is used to track action items in the group.
+Daily stand-ups are carried out, over the course of this project, during weekdays and using WhatsApp.
 
 | Action | Iteration | Date or Date range | Owner | Participants or stakeholders | Status
 | --- | --- | --- | --- | --- | --- |
