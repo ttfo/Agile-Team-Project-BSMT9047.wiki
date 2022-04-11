@@ -1,9 +1,9 @@
-[TO FILL]
+[FOR REFERENCE / TO REMOVE]
 [What’s Different about Agile Cost Management? - table comparison](https://www.dummies.com/article/business-careers-money/business/project-management/whats-different-agile-cost-management-245908/)
 
 ***
-## Sub-section 1
-
+## Estimating costs
+(e.g. based on scope or schedule)
 [200 words]
 
 Why Waterfall-Based Cost Estimation Is Practically Impossible for Modern Digital Products - [link](https://www.nomtek.com/blog/waterfall-cost-estimation-for-modern-digital-products-pitfalls)
@@ -11,21 +11,11 @@ Why Waterfall-Based Cost Estimation Is Practically Impossible for Modern Digital
 HOW DO WATERFALL AND AGILE PROJECT ESTIMATES DIFFER? - [link](https://www.swarmonline.com/how-do-waterfall-and-agile-project-estimates-differ/#:~:text=A%20waterfall%20method%20is%20a,specifications%20with%20cost%2Ftime%20estimates.)
 
 ***
-## Sub-section 2
-
+## Securing funding
+(e.g. budget for the entire project vs. for a single release)
 [200 words]
 
 ***
-## Sub-section 3
-
-[200 words]
-
-***
-## Sub-section 4
-
-[200 words]
-
-***
-## Sub-section 5
-
+## Controlling cost 
+(“Agile teams are most concerned with how quickly the project begins delivering value and at what rate”; act on shorter release cycles to avoid budget overruns)
 [200 words]
