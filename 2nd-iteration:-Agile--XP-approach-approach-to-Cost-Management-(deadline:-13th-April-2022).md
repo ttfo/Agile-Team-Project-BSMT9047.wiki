@@ -22,13 +22,24 @@ The work that will be done at the start of the project, in the early sprints or 
 
 ***
 ## 3. Estimating costs in Agile methodologies
-[200 words]
+Cost estimation for an Agile project will, by definition, be very general at the earliest stage of the project. Details of any costs will not be defined until more information about product vision and roadmaps come to light. As the process progresses, stakeholders will come together to discuss a more detailed cost estimation [mitre n.d.](https://aida.mitre.org/agile/agile-cost-estimation/#:~:text=Agile%20developments%20typically%20use%20cost,of%20points%20for%20each%20story.)
+
+Very often the entire team is involved, including developers, quality assurance, designers etc. Each part of the team is expected to define their own expected time parameters at this stage, without a project manager or team lead prescribing the expectations. The responsibility for estimating costs is distributed throughout different roles and different areas of business. They each have a very narrow focus on their own area and strong accountability for estimating the amount of work required accurately. [XSolve, n.d.](https://www.youtube.com/watch?v=HAEwwfpWY48)
+
+The development team is often responsible for estimating the project elements based on the customer requirements, sometimes in conjunction with a Scrum master (for example). The different members of these teams will collaborate closely, refining ideas and solutions as they do so. When the responsibility for estimating the costs of the project is spread across many parties it can result in greater predictability than a traditional top-down approach. [Xsolve, n.d.](https://www.youtube.com/watch?v=HAEwwfpWY48)
+
 
 ***
 ## 4. Determining budget in Agile methodologies
 
-[200 words]
-Planning, estimating costs, determining budgets
+It is ultimately the responsibility of the customer, or product owner, to define the budget. This will define the scope of the project and allow the development team to investigate solutions that fulfil the customer brief. The first iteration of this process may involve a rough estimation based on customer requirements [Xsolve, n.d.](https://www.youtube.com/watch?v=HAEwwfpWY48).
+
+Many organisations will initiate a product workshop with the customer and wider team to define these requirements in more detail. The next step will be to plan the first release, after which the team can begin to deliver sprints. Agile gives developers the opportunity to re-assess and change the course of the development after every sprint/iteration based on user feedback or new information, and this may affect the budget from the client’s side.
+
+The customer, or client, should receive information continuously about the budget, including time spent on product development, estimated time still required and the current state of development. This gives them a high-level overview of what is happening with the project. It is often the responsibility of a Scrum master (or similar role) to communicate with the client and keep them informed. 
+
+The budget is managed across many different areas without being centralised with one project manager or team lead. This allows for team-wide accountability but requires strong communication across the entire team [XSolve, n.d.](https://www.youtube.com/watch?v=HAEwwfpWY48). 
+
 
 ***
 ## 5. Controlling costs in Agile methodologies
