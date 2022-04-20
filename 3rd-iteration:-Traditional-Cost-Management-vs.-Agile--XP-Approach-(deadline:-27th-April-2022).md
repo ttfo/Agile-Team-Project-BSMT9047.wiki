@@ -4,12 +4,9 @@
 ***
 ## 1. How cost estimates differ between waterfall-based and Agile projects
 
-(e.g. based on scope or schedule)
 [200 words]
 
-Why Waterfall-Based Cost Estimation Is Practically Impossible for Modern Digital Products - [link](https://www.nomtek.com/blog/waterfall-cost-estimation-for-modern-digital-products-pitfalls)
 
-HOW DO WATERFALL AND AGILE PROJECT ESTIMATES DIFFER? - [link](https://www.swarmonline.com/how-do-waterfall-and-agile-project-estimates-differ/#:~:text=A%20waterfall%20method%20is%20a,specifications%20with%20cost%2Ftime%20estimates.)
 
 ***
 ## 2. Securing overall project funding in waterfall vs. through release-cycles in Agile
