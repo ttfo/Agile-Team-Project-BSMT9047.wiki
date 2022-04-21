@@ -75,4 +75,6 @@ Transitioning to agile. (n.d.). Retrieved 10 April 2022, from https://www.pmi.or
 Understanding risk exposure using multiple hierarchies. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/understanding-risk-exposure-multiple-hierarchies-7367
 
 
+Difference between agile and waterfall approaches | APM. (2017, October 23). https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/
+
 
