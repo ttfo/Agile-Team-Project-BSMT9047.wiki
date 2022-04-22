@@ -42,6 +42,8 @@ Keup, M. (2022, February 15). How to Make a Cost Management Plan. ProjectManager
 
 ### L
 
+Layton, M. C. (2017, January 11). What’s Different about Agile Cost Management? John Wiley & Sons, Inc. Retrieved April 22, 2022, from [www.dummies.com](https://www.dummies.com/article/business-careers-money/business/project-management/whats-different-agile-cost-management-245908/).
+
 Leinwand, P. and Couto, V. (2017, March 10). How to Cut Costs More Strategically. Harvard Business Review. Retrieved March 31, 2022, from [hbr.org](https://hbr.org/2017/03/how-to-cut-costs-more-strategically).
 
 Lukas, J. A. (2008). Earned Value Analysis – why it doesn't work. AACE (American Association of Cost Engineering) International Transactions. Retrieved March 31, 2022, from [leanconstruction.org](https://leanconstruction.org/uploads/wp/media/docs/chapterpdf/israel/LukasPaper_Earned-Value-Analysis_EVM.pdf). 
