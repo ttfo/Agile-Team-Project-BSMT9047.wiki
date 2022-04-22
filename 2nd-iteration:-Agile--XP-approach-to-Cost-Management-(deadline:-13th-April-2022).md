@@ -2,7 +2,7 @@
 
 For the Agile Methodology beginners, it is important to know the technical glossary terms and learn several common acronyms.  
 
-The cost Management department is called “Cost Account or Control Account” (CA), is a crucial part of the Project team (Accounting for Agile Projects, n.d.). It is where all the data elements and management activities exist.  It is the control point where technical scope, schedule, and cost parameters are integrated. The Control Account is also the point where work progress is measured, where actual costs are collected, where variance analysis occurs, and where corrective action is initiated. 
+The cost Management department is called “Cost Account or Control Account” (CA), is a crucial part of the Project Team (Accounting for Agile Projects, n.d.). It is where all the data elements and management activities exist.  It is the control point where technical scope, schedule, and cost parameters are integrated. The Control Account is also the point where work progress is measured, where actual costs are collected, where variance analysis occurs, and where corrective action is initiated. 
 
 The CA is managed by the Cost/Control Account Manager (CAM) who is a member of a functional organisation responsible for the CA performance and for the management of its resources to achieve project activities.
 
