@@ -32,6 +32,8 @@ Lukas, J. A. (2008). Earned Value Analysis – why it doesn't work. AACE (Americ
 
 McQuinn, C. (2022, February 23). Claims for additional costs from builders of new children’s hospital now total €554m. The Irish Times. Retrieved March 31, 2022 from [www.irishtimes.com](https://www.irishtimes.com/news/health/claims-for-additional-costs-from-builders-of-new-children-s-hospital-now-total-554m-1.4810352).
 
+Moss, D. (2019, September 13). What is project cost planning and control? Association for Project Management. Retrieved 31 March 2022, from [www.apm.org.uk](https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control).
+
 Mulcahy, R. (2018). PMP Exam Prep. Princeton (9th ed.). United States of America: RMC Publications, Inc.
 
 ### P
@@ -59,7 +61,7 @@ Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrie
 
 
 
-What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
+
 
 ***
 
