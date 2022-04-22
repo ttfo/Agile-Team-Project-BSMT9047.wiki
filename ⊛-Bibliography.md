@@ -2,6 +2,8 @@ _The bibliography follows the [TU Dublin Style Guide](https://github.com/ttfo/Ag
 
 ### A
 
+AiDA - MITRE Corporation. (n.d.). Cost Estimation. Retrieved 11 April 2022, from [aida.mitre.org](https://aida.mitre.org/agile/agile-cost-estimation/#:~:text=Agile%20developments%20typically%20use%20cost,of%20points%20for%20each%20story).
+
 American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022 from [asq.org](https://asq.org/quality-resources/lean).
 
 ### C
