@@ -1,6 +1,7 @@
 ## 1. Roles and responsibilities for Cost Management in Agile, overview
 
-For the Agile Methodology beginners, it is important to know the technical glossary terms and learn several common acronyms.  
+For the Agile Methodology beginners, it is important to know the technical terms and learn several common acronyms. The Association for Project Management provides a handy glossary at this page: [https://www.apm.org.uk/resources/glossary/](https://www.apm.org.uk/resources/glossary/).
+  
 
 The cost Management department is called “Cost Account or Control Account” (CA), is a crucial part of the Project Team (Srinivasan, R., Quan, T., & Reed, P., 2014). It is where all the data elements and management activities exist.  It is the control point where technical scope, schedule, and cost parameters are integrated. The Control Account is also the point where work progress is measured, where actual costs are collected, where variance analysis occurs, and where corrective action is initiated. 
 
