@@ -1,4 +1,3 @@
-***
 ## 1. How cost estimates differ between waterfall-based and Agile projects
 
 Each of the methods has pros and cons: in Agile, we count at least 10 pros that cannot be achieved in Waterfall and vice versa, as well as 10 cons in each that cannot be adapted to all industries in the same way.  However, the difference in industry culture and internal human interactions reduce the flexibility in choosing either model.
