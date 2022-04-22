@@ -1,6 +1,3 @@
-[FOR REFERENCE / TO REMOVE]
-[What’s Different about Agile Cost Management? - table comparison](https://www.dummies.com/article/business-careers-money/business/project-management/whats-different-agile-cost-management-245908/)
-
 ***
 ## 1. How cost estimates differ between waterfall-based and Agile projects
 
@@ -22,4 +19,7 @@ The iterative nature of Agile implies that a product is developed through increm
 ## 3. Differences and similarities in controlling cost and avoiding budget overruns
 
 (“Agile teams are most concerned with how quickly the project begins delivering value and at what rate”; act on shorter release cycles to avoid budget overruns)
+[FOR REFERENCE / TO REMOVE]
+[What’s Different about Agile Cost Management? - table comparison](https://www.dummies.com/article/business-careers-money/business/project-management/whats-different-agile-cost-management-245908/)
+
 [200 words]
