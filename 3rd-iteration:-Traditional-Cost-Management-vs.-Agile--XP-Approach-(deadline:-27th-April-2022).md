@@ -13,8 +13,7 @@ Other factors need to be addressed such as timeframe and total budget cost of th
 ***
 ## 2. Securing overall project funding in waterfall vs. through release-cycles in Agile
 
-(e.g. budget for the entire project vs. for a single release)
-[200 words]
+In the Waterfall/Traditional approach, projects are funded before their official kick-off, and following the initial planning/estimating phase; in Agile instead funding is secured "after the product roadmap stage is complete. Some organizations even fund agile projects one release at a time; product owners will secure funding after completing release planning for each release" (Layton, 2017).
 
 ***
 ## 3. Differences and similarities in controlling cost and avoiding budget overruns
