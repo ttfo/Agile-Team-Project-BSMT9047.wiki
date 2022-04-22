@@ -69,13 +69,13 @@ Wrike.com. (n.d.). What Is Work Breakdown Structure in Project Management? Wrike
 
 ***
 
-Accounting for agile projects. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/accounting-agile-projects-9303
+Srinivasan, R., Quan, T., & Reed, P. (2014). Accounting for agile projects. Paper presented at PMI® Global Congress 2014—North America, Phoenix, AZ. Newtown Square, PA: Project Management Institute.
+
+Charoenngam, C. (1993). Utilization of influence diagram for the design and integration of the construction and measurement control environment. Project Management Journal, 24(1), 5–16, 22.
+
+Schmitt, P. (2003). New product development: tools, tips and techniques. Paper presented at PMI® Global Congress 2003—North America, Baltimore, MD. Newtown Square, PA: Project Management Institute.
 
 Cost Management. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/cost-management-body-knowledge-project-1816
-
-Influence diagram understand interrelationship information flows. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/influence-diagram-understand-interrelationship-information-flows-2105
-
-New product development. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/new-products-development-tools-tips-techniques-7684
 
 Project management Glossary | Terms used by project professional. (2020, April 22). https://www.apm.org.uk/resources/glossary/
 
