@@ -6,6 +6,8 @@ American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022
 
 ### C
 
+Charoenngam, C. (1993). Utilization of influence diagram for the design and integration of the construction and measurement control environment. Project Management Journal, 24(1), 5–16, 22.
+
 Contract Award—Catering And Catering Services Framework Agreement, Romania (471173863). (n.d.). Retrieved 31 March 2022, from [www.tendersinfo.com](https://www.tendersinfo.com/tenders_details/471173863?desc=Catering-And-Catering-Services-Framework-Agreement).
 
 Cottmeyer, M. (2008). Refactor your PMP: Cost Management. Retrieved April 9, 2022 from [www.leadingagile.com](https://www.leadingagile.com/2008/06/refactor-your-pmp-cost-management/). 
@@ -17,6 +19,10 @@ Elatta, S. and Morrell, K. (2010). Why failing early in agile is a good thing! A
 ### F 
 
 Flyvbjerg, B. and Budzier, A. (2011). Why Your IT Project May Be Riskier Than You Think. Harvard Business Review. Retrieved April 9, 2022 from [hbr.org](https://hbr.org/2011/09/why-your-it-project-may-be-riskier-than-you-think).
+
+### H
+
+Hillson, D. (2007). Understanding risk exposure using multiple hierarchies. Paper presented at PMI® Global Congress 2007—EMEA, Budapest, Hungary. Newtown Square, PA: Project Management Institute.
 
 ### K
 
@@ -46,9 +52,13 @@ Reichel, C. W. (2006). Earned value management systems (EVMS): "you too can do e
 
 ### S
 
+Schmitt, P. (2003). New product development: tools, tips and techniques. Paper presented at PMI® Global Congress 2003—North America, Baltimore, MD. Newtown Square, PA: Project Management Institute.
+
 Scott, W. C. (2016, February 8). Earned Value Analysis. National Institute of Building Sciences. Retrieved March 31, 2022 from [www.wbdg.org]( https://www.wbdg.org/resources/earned-value-analysis).
 
 Smith, P. (2013). Project Cost Management – global issues and challenges. Dubrovnik, Croatia: 27th IPMA (International Project Management Association) World Congress. Retrieved March 31, 2022 from [www.sciencedirect.com](https://www.sciencedirect.com/journal/procedia-social-and-behavioral-sciences/vol/119/suppl/C).
+
+Srinivasan, R., Quan, T., & Reed, P. (2014). Accounting for agile projects. Paper presented at PMI® Global Congress 2014—North America, Phoenix, AZ. Newtown Square, PA: Project Management Institute.
 
 ### T
 
@@ -64,17 +74,6 @@ Wrike.com. (n.d.). What Is Work Breakdown Structure in Project Management? Wrike
 
 
 
-
-
-
-***
-
-Srinivasan, R., Quan, T., & Reed, P. (2014). Accounting for agile projects. Paper presented at PMI® Global Congress 2014—North America, Phoenix, AZ. Newtown Square, PA: Project Management Institute.
-
-Charoenngam, C. (1993). Utilization of influence diagram for the design and integration of the construction and measurement control environment. Project Management Journal, 24(1), 5–16, 22.
-
-Schmitt, P. (2003). New product development: tools, tips and techniques. Paper presented at PMI® Global Congress 2003—North America, Baltimore, MD. Newtown Square, PA: Project Management Institute.
-
 Cost Management. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/cost-management-body-knowledge-project-1816
 
 Project management Glossary | Terms used by project professional. (2020, April 22). https://www.apm.org.uk/resources/glossary/
@@ -86,9 +85,6 @@ The Science of Uncertainty? Project Estimation | PMI. (n.d.). Retrieved 10 April
 Traffic lights to burndowns. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/introduction-visual-management-systems-5960
 
 Transitioning to agile. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/transitioning-agile-ten-success-strategies-5841
-
-Understanding risk exposure using multiple hierarchies. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/understanding-risk-exposure-multiple-hierarchies-7367
-
 
 Difference between agile and waterfall approaches | APM. (2017, October 23). https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/
 
