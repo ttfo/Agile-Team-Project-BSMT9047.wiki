@@ -6,6 +6,8 @@ AiDA - MITRE Corporation. (n.d.). Cost Estimation. Retrieved April 11, 2022, fro
 
 American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022, from [asq.org](https://asq.org/quality-resources/lean).
 
+Association for Project Management. (n.d.). Difference between agile and waterfall approaches to project management. APM, Association for Project Management. Retrieved April 21, 2022, from [www.apm.org.uk](https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/).
+
 ### C
 
 Carilli, J. F. (2013). Transitioning to agile: ten success strategies. Paper presented at PMI® Global Congress 2013—North America, New Orleans, LA. Newtown Square, PA: Project Management Institute.
@@ -87,10 +89,3 @@ Wrike.com. (n.d.). What Is Work Breakdown Structure in Project Management? Wrike
 XSolve (2018, March 14). Budgeting in agile projects | Agile Practitioners #2. [Video file]. Retrieved April 11, 2022, from [youtube.com](https://www.youtube.com/watch?v=HAEwwfpWY48).
 
 ***
-
-
-
-
-Difference between agile and waterfall approaches | APM. (2017, October 23). https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/
-
-
