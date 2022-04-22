@@ -54,6 +54,10 @@ Smith, P. (2013). Project Cost Management – global issues and challenges. Dubr
 
 Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrieved 31 March 2022, from [www.tendersinfo.com](https://www.tendersinfo.com/details/471683051?desc=Secondary-School-Construction-Work).
 
+### W
+
+Wrike.com. (n.d.). What Is Work Breakdown Structure in Project Management? Wrike, Inc. Retrieved 31 March 2022, from [wrike.com](https://www.wrike.com/project-management-guide/faq/what-is-work-breakdown-structure-in-project-management/)
+
 ***
 
 
