@@ -18,6 +18,10 @@ Elatta, S. and Morrell, K. (2010). Why failing early in agile is a good thing! A
 
 Flyvbjerg, B. and Budzier, A. (2011). Why Your IT Project May Be Riskier Than You Think. Harvard Business Review. Retrieved April 9, 2022 from [hbr.org](https://hbr.org/2011/09/why-your-it-project-may-be-riskier-than-you-think).
 
+### K
+
+Keup, M. (2022, February 15). How to Make a Cost Management Plan. ProjectManager.com, Inc. Retrieved 31 March 2022, from www.projectmanager.com](https://www.projectmanager.com/blog/cost-management-plan).
+
 ### L
 
 Lukas, J. A. (2008). Earned Value Analysis – why it doesn't work. AACE (American Association of Cost Engineering) International Transactions. Retrieved March 31, 2022 from [leanconstruction.org](https://leanconstruction.org/uploads/wp/media/docs/chapterpdf/israel/LukasPaper_Earned-Value-Analysis_EVM.pdf). 
@@ -51,9 +55,7 @@ Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrie
 
 
 
-How to Make a Cost Management Plan. (2022, February 15). ProjectManager.Com. https://www.projectmanager.com/blog/cost-management-plan
 Leinwand, P., & Couto, V. (2017, March 10).
-
 How to Cut Costs More Strategically. Harvard Business Review. https://hbr.org/2017/03/how-to-cut-costs-more-strategically
 
 What is project cost planning and control? | APM. (2019, September 13). https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control/
