@@ -20,7 +20,7 @@ Flyvbjerg, B. and Budzier, A. (2011). Why Your IT Project May Be Riskier Than Yo
 
 ### K
 
-Keup, M. (2022, February 15). How to Make a Cost Management Plan. ProjectManager.com, Inc. Retrieved 31 March 2022, from www.projectmanager.com](https://www.projectmanager.com/blog/cost-management-plan).
+Keup, M. (2022, February 15). How to Make a Cost Management Plan. ProjectManager.com, Inc. Retrieved 31 March 2022, from [www.projectmanager.com](https://www.projectmanager.com/blog/cost-management-plan).
 
 ### L
 
