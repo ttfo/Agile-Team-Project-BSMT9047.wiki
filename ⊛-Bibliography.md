@@ -8,6 +8,8 @@ American Society for Quality (2022). What is Lean?. ASQ. Retrieved April 9, 2022
 
 ### C
 
+Carilli, J. F. (2013). Transitioning to agile: ten success strategies. Paper presented at PMI® Global Congress 2013—North America, New Orleans, LA. Newtown Square, PA: Project Management Institute.
+
 Charoenngam, C. (1993). Utilization of influence diagram for the design and integration of the construction and measurement control environment. Project Management Journal, 24(1), 5–16, 22.
 
 Contract Award—Catering And Catering Services Framework Agreement, Romania (471173863). (n.d.). Retrieved March 31, 2022, from [www.tendersinfo.com](https://www.tendersinfo.com/tenders_details/471173863?desc=Catering-And-Catering-Services-Framework-Agreement).
@@ -22,7 +24,13 @@ Elatta, S. and Morrell, K. (2010). Why failing early in agile is a good thing! A
 
 Flyvbjerg, B. and Budzier, A. (2011). Why Your IT Project May Be Riskier Than You Think. Harvard Business Review. Retrieved April 9, 2022, from [hbr.org](https://hbr.org/2011/09/why-your-it-project-may-be-riskier-than-you-think).
 
+### G
+
+Georgas, P. G. & Vallance, G. V. (1986). Cost management. Project Management Journal, 17(3), 47–54.
+
 ### H
+
+Huether, D. (2012). Traffic lights to burndowns: an introduction to visual management systems. Paper presented at PMI® Global Congress 2012—North America, Vancouver, British Columbia, Canada. Newtown Square, PA: Project Management Institute.
 
 Hillson, D. (2007). Understanding risk exposure using multiple hierarchies. Paper presented at PMI® Global Congress 2007—EMEA, Budapest, Hungary. Newtown Square, PA: Project Management Institute.
 
@@ -39,6 +47,8 @@ Lukas, J. A. (2008). Earned Value Analysis – why it doesn't work. AACE (Americ
 ### M
 
 McQuinn, C. (2022, February 23). Claims for additional costs from builders of new children’s hospital now total €554m. The Irish Times. Retrieved March 31, 2022, from [www.irishtimes.com](https://www.irishtimes.com/news/health/claims-for-additional-costs-from-builders-of-new-children-s-hospital-now-total-554m-1.4810352).
+
+Meyer, F. (2019). Right Mix: A Collaborative Kanban Solution and Daily Standups Create Greater Transparency. PM Network, 33, 24–25.
 
 Moss, D. (2019, September 13). What is project cost planning and control? Association for Project Management. Retrieved March 31, 2022, from [www.apm.org.uk](https://www.apm.org.uk/resources/what-is-project-management/what-is-project-cost-planning-and-control).
 
@@ -66,6 +76,8 @@ Srinivasan, R., Quan, T., & Reed, P. (2014). Accounting for agile projects. Pape
 
 Tender—Secondary School Construction Work, Ireland (471683051). (n.d.). Retrieved March 31, 2022, from [www.tendersinfo.com](https://www.tendersinfo.com/details/471683051?desc=Secondary-School-Construction-Work).
 
+Thomas, J. (2019). The Science of Uncertainty: Blown Budgets and Destroyed Schedules? Sometimes, It's Weak Project Estimation That's to Blame. PM Network, 33, 56–61.
+
 ### W
 
 Wrike.com. (n.d.). What Is Work Breakdown Structure in Project Management? Wrike, Inc. Retrieved April 3, 2022, from [wrike.com](https://www.wrike.com/project-management-guide/faq/what-is-work-breakdown-structure-in-project-management/).
@@ -80,17 +92,14 @@ XSolve (2018, March 14). Budgeting in agile projects | Agile Practitioners #2. [
 
 
 
-Cost Management. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/cost-management-body-knowledge-project-1816
+
+
+
 
 Project management Glossary | Terms used by project professional. (2020, April 22). https://www.apm.org.uk/resources/glossary/
 
-Right Mix?Creating Transparency with Kanban and Daily Standups. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/creating-transparency-kanban-daily-standups-11513
 
-The Science of Uncertainty? Project Estimation | PMI. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/science-uncertainty-project-estimation-11520
 
-Traffic lights to burndowns. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/introduction-visual-management-systems-5960
-
-Transitioning to agile. (n.d.). Retrieved 10 April 2022, from https://www.pmi.org/learning/library/transitioning-agile-ten-success-strategies-5841
 
 Difference between agile and waterfall approaches | APM. (2017, October 23). https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/
 
