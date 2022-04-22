@@ -6,7 +6,7 @@ The cost Management department is called “Cost Account or Control Account” (
 
 The CA is managed by the Cost/Control Account Manager (CAM) who is a member of a functional organisation responsible for the CA performance and for the management of its resources to achieve project activities.
 
-The CAM has the duty to organise the flow diagram of the department (Charoenngam, C., 1993) from collecting initial data through the Organisation Breakdown Structure (OBS) till the delivery of the project. OBS is a structure by which all elements of a project are fragmented. It should cover Cost Breakdown Structure (CBS), Organisational Breakdown Structure (OBS), Product Breakdown Structure (PBS) and Work Breakdown Structure (WBS). (Understanding Risk Exposure Using Multiple Hierarchies, n.d.)
+The CAM has the duty to organise the flow diagram of the department (Charoenngam, C., 1993) from collecting initial data through the Organisation Breakdown Structure (OBS) till the delivery of the project. OBS is a structure by which all elements of a project are fragmented. It should cover Cost Breakdown Structure (CBS), Organisational Breakdown Structure (OBS), Product Breakdown Structure (PBS) and Work Breakdown Structure (WBS) (Hillson, D., 2007).
 
 The incorporation of the WBS and the OBS at the Control Account level can be displayed as a matrix called Responsibility Assignment Matrix (RAM) (Schmitt, P., 2003). This is the responsibility assignment matrix, where the process turns each element as a Control Account with a Control Account Manager responsible for its completion to budget.
 
