@@ -91,16 +91,6 @@ XSolve (2018, March 14). Budgeting in agile projects | Agile Practitioners #2. [
 
 
 
-
-
-
-
-
-Project management Glossary | Terms used by project professional. (2020, April 22). https://www.apm.org.uk/resources/glossary/
-
-
-
-
 Difference between agile and waterfall approaches | APM. (2017, October 23). https://www.apm.org.uk/resources/find-a-resource/agile-project-management/difference-between-agile-and-waterfall-approaches/
 
 
