@@ -22,5 +22,5 @@ This table is used to track action items in the group.
 | Complete section 2 of '3rd iteration: Traditional Cost Management vs. Agile XP Approach (deadline: 27th April 2022)' | 3 | 12/04 - 25/04 | Mattia | Group 3 | Completed 23/04
 | Complete section 3 of '3rd iteration: Traditional Cost Management vs. Agile XP Approach (deadline: 27th April 2022)' | 3 | 12/04 - 25/04 | Mark | Group 3 | In Progress
 | ⊛ Weekly sprint review | 3 | 21/04, 2pm | Zak & Mattia & Mark | Group 3 | Completed
-| Review references & make them consistent across the wiki | 3 | 25/04 - 27/04 | Mattia | Group 3 | Open
+| Review references & make them consistent across the wiki | 3 | 25/04 - 27/04 | Mattia | Group 3 | Completed 25/04
 | ⊛ Closure of the project | 3 | 25/04 | Zak & Mattia & Mark | Group 3 | Open
