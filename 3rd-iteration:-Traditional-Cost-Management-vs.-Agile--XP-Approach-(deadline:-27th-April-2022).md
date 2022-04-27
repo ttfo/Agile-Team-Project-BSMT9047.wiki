@@ -17,8 +17,8 @@ The iterative nature of Agile implies that a product is developed through increm
 ***
 ## 3. Differences and similarities in controlling cost and avoiding budget overruns
 
-(“Agile teams are most concerned with how quickly the project begins delivering value and at what rate”; act on shorter release cycles to avoid budget overruns)
-[FOR REFERENCE / TO REMOVE]
-[What’s Different about Agile Cost Management? - table comparison](https://www.dummies.com/article/business-careers-money/business/project-management/whats-different-agile-cost-management-245908/)
+An Agile approach will offer much more flexibility in controlling costs to a project where requirements may change quickly. Importantly, this approach allows a project to generate income at a much earlier stage than a traditional approach. Teams may decide to ship a basic product with limited functionality that can start generating revenue and thereby ensure that future developments are effectively self-funded. This means that projects can begin development at a stage where only a small amount of funding has been secured. 
 
-[100-150 words]
+The traditional approach requires that most of the funding is in place by the time the project commences. This requires a commitment to completing the final iteration of the project as planned, regardless of budget overruns or unplanned costs. An Agile project might be abandoned if early releases are less successful than forecast, giving investors confidence that they will not be required to throw good money after bad. 
+
+
